@@ -4,12 +4,22 @@ plugins {
     id 'maven-publish'
     id 'net.minecraftforge.gradle' version '[6.0,6.2)'
 }
-version = mod_version
-group = mod_group_id
-base { archivesName = mod_id }
+
+def mcVersion = project.property('minecraft_version').toString()
+def forgeVersion = project.property('forge_version').toString()
+def modIdValue = project.property('mod_id').toString()
+def modNameValue = project.property('mod_name').toString()
+def modVersionValue = project.property('mod_version').toString()
+def modGroupValue = project.property('mod_group_id').toString()
+
+version = modVersionValue
+group = modGroupValue
+base { archivesName = modIdValue }
+
 java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
 minecraft {
-    mappings channel: 'official', version: minecraft_version
+    mappings channel: 'official', version: mcVersion
     copyIdeResources = true
     runs {
         configureEach {
@@ -22,20 +32,28 @@ minecraft {
         server { args '--nogui' }
     }
 }
+
 repositories {}
+
 dependencies {
-    minecraft "net.minecraftforge:forge:\u0024{minecraft_version}-\u0024{forge_version}"
+    minecraft "net.minecraftforge:forge:${mcVersion}-${forgeVersion}"
 }
-tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
 processResources {
-    var replaceProperties = [
-        minecraft_version: minecraft_version,
-        forge_version: forge_version,
-        mod_id: mod_id,
-        mod_name: mod_name,
-        mod_version: mod_version,
-        mod_group_id: mod_group_id
+    def replaceProperties = [
+        minecraft_version: mcVersion,
+        forge_version: forgeVersion,
+        mod_id: modIdValue,
+        mod_name: modNameValue,
+        mod_version: modVersionValue,
+        mod_group_id: modGroupValue
     ]
     inputs.properties replaceProperties
-    filesMatching(['META-INF/mods.toml', 'pack.mcmeta']) { expand replaceProperties }
+    filesMatching(['META-INF/mods.toml', 'pack.mcmeta']) {
+        expand replaceProperties
+    }
 }
