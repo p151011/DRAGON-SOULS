@@ -2,7 +2,7 @@ package com.dragonsouls.registry;
 
 import com.dragonsouls.DragonSouls;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.item.SpawnEggItem;
+import net.minecraftforge.common.ForgeSpawnEggItem;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
@@ -16,7 +16,7 @@ public final class DSItems {
 
     public static final RegistryObject<Item> GOLDEN_DRAGON_SPAWN_EGG =
             ITEMS.register("golden_dragon_spawn_egg", () ->
-                    new SpawnEggItem(DSEntities.GOLDEN_DRAGON.get(), 0xD99B22, 0xFFF0A6, new Item.Properties()));
+                    new ForgeSpawnEggItem(DSEntities.GOLDEN_DRAGON, 0xD99B22, 0xFFF0A6, new Item.Properties()));
 
     public static final RegistryObject<Item> GOLDEN_DRAGON_SOUL = soul("golden_dragon_soul");
     public static final RegistryObject<Item> SHADOW_DRAGON_SOUL = soul("shadow_dragon_soul");
