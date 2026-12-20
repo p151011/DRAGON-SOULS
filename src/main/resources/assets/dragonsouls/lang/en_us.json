@@ -1,0 +1,16 @@
+{
+  "item.dragonsouls.soul_extractor": "Soul Extractor",
+  "item.dragonsouls.golden_dragon_soul": "Golden Dragon Soul",
+  "item.dragonsouls.shadow_dragon_soul": "Shadow Dragon Soul",
+  "item.dragonsouls.frost_dragon_soul": "Frost Dragon Soul",
+  "item.dragonsouls.inferno_dragon_soul": "Inferno Dragon Soul",
+  "item.dragonsouls.nature_dragon_soul": "Nature Dragon Soul",
+  "item.dragonsouls.cosmic_dragon_soul": "Cosmic Dragon Soul",
+  "item.dragonsouls.golden_dragon_blade": "Aurelius' Dawnblade",
+  "item.dragonsouls.shadow_dragon_scythe": "Umbra's Reaper",
+  "item.dragonsouls.frost_dragon_spear": "Glacius' Permafrost Lance",
+  "item.dragonsouls.inferno_twinblades": "Infernak's Emberfangs",
+  "item.dragonsouls.nature_dragon_bow": "Sylvara's Thornbow",
+  "item.dragonsouls.cosmic_dragon_staff": "Astryx's Starcaller",
+  "item.dragonsouls.god_dragon_godslayer": "Deus' Godslayer"
+}
