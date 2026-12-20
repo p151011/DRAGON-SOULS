@@ -1,0 +1,22 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+[[mods]]
+modId="\u0024{mod_id}"
+version="\u0024{mod_version}"
+displayName="\u0024{mod_name}"
+description='''
+Hunt ancient dragons, defeat them, and extract their souls to forge legendary weapons.
+'''
+[[dependencies.\u0024{mod_id}]]
+modId="forge"
+mandatory=true
+versionRange="[47.3.0,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.\u0024{mod_id}]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"
