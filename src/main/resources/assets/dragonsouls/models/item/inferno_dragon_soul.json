@@ -1,0 +1,4 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": { "layer0": "dragonsouls:item/inferno_dragon_soul" }
+}
